@@ -39,20 +39,20 @@ arches:
     name: gcc
     evr: 11.5.0-17.el9_9
     sourcerpm: gcc-11.5.0-17.el9_9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/aarch64/appstream/os/Packages/g/glibc-devel-2.34-290.el9_9.2.aarch64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/aarch64/appstream/os/Packages/g/glibc-devel-2.34-290.el9_9.3.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-rpms
-    size: 576893
-    checksum: sha256:3f8abeec1d485d3a75af600c94b8b5c08e925303d3912edfff4acb1f10774032
+    size: 576628
+    checksum: sha256:da001dd8f844412688875bc91baf03cf2ef7215c1ea629820d736e2bc1a4d662
     name: glibc-devel
-    evr: 2.34-290.el9_9.2
-    sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/aarch64/appstream/os/Packages/k/kernel-headers-5.14.0-741.35.1.el9_9.aarch64.rpm
+    evr: 2.34-290.el9_9.3
+    sourcerpm: glibc-2.34-290.el9_9.3.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/aarch64/appstream/os/Packages/k/kernel-headers-5.14.0-741.37.1.el9_9.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-rpms
-    size: 2808493
-    checksum: sha256:6413a328795a0b62a88f9b9740d28b0020fd6fbc93472f803d9506f2c6725491
+    size: 2824505
+    checksum: sha256:bef4f3f4104b7ec1e1c58d25ddf2e1be226574fdc023f43a9938783659cd1c3f
     name: kernel-headers
-    evr: 5.14.0-741.35.1.el9_9
-    sourcerpm: kernel-5.14.0-741.35.1.el9_9.src.rpm
+    evr: 5.14.0-741.37.1.el9_9
+    sourcerpm: kernel-5.14.0-741.37.1.el9_9.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9/aarch64/appstream/os/Packages/l/libasan-11.5.0-17.el9_9.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-rpms
     size: 411765
@@ -939,20 +939,20 @@ arches:
     name: gcc
     evr: 11.5.0-17.el9_9
     sourcerpm: gcc-11.5.0-17.el9_9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/ppc64le/appstream/os/Packages/g/glibc-devel-2.34-290.el9_9.2.ppc64le.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/ppc64le/appstream/os/Packages/g/glibc-devel-2.34-290.el9_9.3.ppc64le.rpm
     repoid: rhel-9-for-ppc64le-appstream-rpms
-    size: 590660
-    checksum: sha256:441535635bf95210ca4da345749d4ea0865fdeb0931d00eec747d988ee626451
+    size: 590447
+    checksum: sha256:5ba7c47512220726c9d5d2358791fc969c166f752fecb314107c3bc25a070f37
     name: glibc-devel
-    evr: 2.34-290.el9_9.2
-    sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/ppc64le/appstream/os/Packages/k/kernel-headers-5.14.0-741.35.1.el9_9.ppc64le.rpm
+    evr: 2.34-290.el9_9.3
+    sourcerpm: glibc-2.34-290.el9_9.3.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/ppc64le/appstream/os/Packages/k/kernel-headers-5.14.0-741.37.1.el9_9.ppc64le.rpm
     repoid: rhel-9-for-ppc64le-appstream-rpms
-    size: 2832317
-    checksum: sha256:6e2cc1e8cbff6e31f659972785c0b6591f8970a1544ce0537bde9abb5d9c267b
+    size: 2848377
+    checksum: sha256:36644fecee3b2c1ec28d315ce79cfc66717377393a4a5214ba7e71ce09b7d4d1
     name: kernel-headers
-    evr: 5.14.0-741.35.1.el9_9
-    sourcerpm: kernel-5.14.0-741.35.1.el9_9.src.rpm
+    evr: 5.14.0-741.37.1.el9_9
+    sourcerpm: kernel-5.14.0-741.37.1.el9_9.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9/ppc64le/appstream/os/Packages/l/libasan-11.5.0-17.el9_9.ppc64le.rpm
     repoid: rhel-9-for-ppc64le-appstream-rpms
     size: 443877
@@ -1846,27 +1846,27 @@ arches:
     name: gcc
     evr: 11.5.0-17.el9_9
     sourcerpm: gcc-11.5.0-17.el9_9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/s390x/appstream/os/Packages/g/glibc-devel-2.34-290.el9_9.2.s390x.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/s390x/appstream/os/Packages/g/glibc-devel-2.34-290.el9_9.3.s390x.rpm
     repoid: rhel-9-for-s390x-appstream-rpms
-    size: 57330
-    checksum: sha256:05ea1963ab796f3613b438dff1748d599117023d8d415d7a0e73496dd6c52a54
+    size: 57091
+    checksum: sha256:b86b21eee8386e2d0387b804777269d5ac5d9a4e12fc9e4ae4c27fb1f47e0fae
     name: glibc-devel
-    evr: 2.34-290.el9_9.2
-    sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/s390x/appstream/os/Packages/g/glibc-headers-2.34-290.el9_9.2.s390x.rpm
+    evr: 2.34-290.el9_9.3
+    sourcerpm: glibc-2.34-290.el9_9.3.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/s390x/appstream/os/Packages/g/glibc-headers-2.34-290.el9_9.3.s390x.rpm
     repoid: rhel-9-for-s390x-appstream-rpms
-    size: 557373
-    checksum: sha256:a1227f1908c55c54c0337cae3378b6700ee5da2170419f960b3b076132b4eb02
+    size: 557222
+    checksum: sha256:96f2d14ca95381f06c090c30a966adb418f7e42f3c3828366b0eebd6e36d1290
     name: glibc-headers
-    evr: 2.34-290.el9_9.2
-    sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/s390x/appstream/os/Packages/k/kernel-headers-5.14.0-741.35.1.el9_9.s390x.rpm
+    evr: 2.34-290.el9_9.3
+    sourcerpm: glibc-2.34-290.el9_9.3.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/s390x/appstream/os/Packages/k/kernel-headers-5.14.0-741.37.1.el9_9.s390x.rpm
     repoid: rhel-9-for-s390x-appstream-rpms
-    size: 2838493
-    checksum: sha256:6fd39a581195c99134a0cbe807098d299159311fd76e083a8a097e2b19962e66
+    size: 2854521
+    checksum: sha256:172c5ccbcb410eb25a5210bacd7c08dd4734bb66d3c53b40e4ecd89cc3306ced
     name: kernel-headers
-    evr: 5.14.0-741.35.1.el9_9
-    sourcerpm: kernel-5.14.0-741.35.1.el9_9.src.rpm
+    evr: 5.14.0-741.37.1.el9_9
+    sourcerpm: kernel-5.14.0-741.37.1.el9_9.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9/s390x/appstream/os/Packages/l/libasan-11.5.0-17.el9_9.s390x.rpm
     repoid: rhel-9-for-s390x-appstream-rpms
     size: 413986
@@ -2753,27 +2753,27 @@ arches:
     name: gcc
     evr: 11.5.0-17.el9_9
     sourcerpm: gcc-11.5.0-17.el9_9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/g/glibc-devel-2.34-290.el9_9.2.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/g/glibc-devel-2.34-290.el9_9.3.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-rpms
-    size: 46266
-    checksum: sha256:96240bba149cd8be734f7378393b448cf08bc460b2f3a78818f6b2644103f73e
+    size: 46042
+    checksum: sha256:2de95e6ebec46b5e4e2e7061ba29c8076dfabd16b96ad57b559ad2775e94518a
     name: glibc-devel
-    evr: 2.34-290.el9_9.2
-    sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/g/glibc-headers-2.34-290.el9_9.2.x86_64.rpm
+    evr: 2.34-290.el9_9.3
+    sourcerpm: glibc-2.34-290.el9_9.3.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/g/glibc-headers-2.34-290.el9_9.3.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-rpms
-    size: 566703
-    checksum: sha256:1c3412d29073e83aae029c23bee09a27c24bc5166b2d6f68019ccc3a5e0471b8
+    size: 566597
+    checksum: sha256:617794509d02c1f8870d613bcb82f714e0f70886c5554f01709f53737ef535d5
     name: glibc-headers
-    evr: 2.34-290.el9_9.2
-    sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/k/kernel-headers-5.14.0-741.35.1.el9_9.x86_64.rpm
+    evr: 2.34-290.el9_9.3
+    sourcerpm: glibc-2.34-290.el9_9.3.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/k/kernel-headers-5.14.0-741.37.1.el9_9.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-rpms
-    size: 2847785
-    checksum: sha256:91f842c4e22b497c0cde433fb5057c07d369370df68a3c4d180abc082612a78c
+    size: 2863789
+    checksum: sha256:eec874a5fb77d3359dc21c02a5f1934b06bc1e93229370d29ce7f53f4070b6c4
     name: kernel-headers
-    evr: 5.14.0-741.35.1.el9_9
-    sourcerpm: kernel-5.14.0-741.35.1.el9_9.src.rpm
+    evr: 5.14.0-741.37.1.el9_9
+    sourcerpm: kernel-5.14.0-741.37.1.el9_9.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/l/libmpc-1.2.1-4.el9.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-rpms
     size: 66075
